@@ -181,24 +181,25 @@ Run all cells sequentially.
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
 
+```bash
 Heart-Disease-Prediction/
 │
-├── Heart Disease Prediction-1.ipynb
-├── heart.csv
-├── README.md
-└── requirements.txt
-
+├── Heart Disease Prediction-1.ipynb   # Main ML notebook
+├── README.md                          # Project documentation          
+├── heart.csv                          # Dataset        
+└── requirements.txt                   # Dependencies
+```
 ---
 
-💡 Key Features
+## ⭐ Key Features
 
-✔ Predicts heart disease risk
-✔ Performs complete data analysis
-✔ Uses multiple ML algorithms
-✔ Compares model performance
-✔ Visual representation of results
+- ✅ Predicts heart disease risk
+- ✅ Performs complete data analysis
+- ✅ Uses multiple ML algorithms
+- ✅ Compares model performance
+- ✅ Provides visual representation of results
 
 ---
 
